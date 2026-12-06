@@ -198,9 +198,7 @@ README.md
 
 ---
 
-## License
 
-Add your license here (for example MIT).
 
 ## Author
 
