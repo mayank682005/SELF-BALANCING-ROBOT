@@ -171,11 +171,11 @@ I-term limit = 500 (output units)   Output limit = +-999
 ## Project structure
 
 ```
-Core/
-  Inc/main.h
-  Src/main.c       # IMU driver, filter, PID, motor control, control loop
-images/            # photos and schematic used in this README
-*.ioc              # CubeMX configuration
+SELF_BALANCING-ROBOT/
+                  Core/
+                     Inc/main.h
+                     Src/main.c       # IMU driver, filter, PID, motor control, control loop           
+                     test4.ioc              # CubeMX configuration
 README.md
 ```
 
