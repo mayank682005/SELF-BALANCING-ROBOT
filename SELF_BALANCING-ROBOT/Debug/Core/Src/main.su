@@ -1,0 +1,14 @@
+../Drivers/CMSIS/Include/core_cm4.h:2064:26:ITM_SendChar	16	static,ignoring_inline_asm
+../Core/Src/main.c:80:5:_write	32	static
+../Core/Src/main.c:147:5:PID_Compute	40	static
+../Core/Src/main.c:172:6:gyro	40	static
+../Core/Src/main.c:198:6:stop	8	static
+../Core/Src/main.c:210:6:motor_control	16	static
+../Core/Src/main.c:254:5:main	32	static
+../Core/Src/main.c:330:6:SystemClock_Config	88	static
+../Core/Src/main.c:377:13:MX_I2C1_Init	8	static
+../Core/Src/main.c:411:13:MX_TIM2_Init	32	static
+../Core/Src/main.c:456:13:MX_TIM3_Init	64	static
+../Core/Src/main.c:527:13:MX_GPIO_Init	40	static
+../Core/Src/main.c:554:6:HAL_TIM_PeriodElapsedCallback	24	static
+../Core/Src/main.c:585:6:Error_Handler	4	static,ignoring_inline_asm
